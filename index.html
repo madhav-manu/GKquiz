@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>General Knowledge Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="General Knowledge Quiz home">
+        <span class="brand-mark">GK</span>
+        <span>
+          <strong>Quiz System</strong>
+          <small>General Knowledge</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Quiz highlights">
+        <span>200 Questions</span>
+        <span>8 Topics</span>
+        <span>Instant Review</span>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <span class="theme-icon" aria-hidden="true">D</span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </header>
+
+    <main
+      class="main-content"
+      id="app"
+      tabindex="-1"
+      data-question-pool="200"
+      data-topic-areas="8"
+    ></main>
+
+    <footer class="site-footer">
+      <span>General Knowledge Quiz System</span>
+      <span id="latestScore"></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
